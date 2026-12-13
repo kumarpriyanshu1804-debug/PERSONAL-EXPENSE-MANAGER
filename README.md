@@ -48,3 +48,7 @@ The project was tested with valid and invalid inputs, including budget values, e
 Conclusion
 
 This project helps users track their expenses and manage their monthly budget easily.
+
+
+
+Mentored by - @satyaprakashsethy
